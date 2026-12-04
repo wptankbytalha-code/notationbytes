@@ -20,6 +20,20 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- High-Quality Vector SVG Icon Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="svg-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+    <symbol id="svg-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+    <symbol id="svg-trend" viewBox="0 0 24 24"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></symbol>
+    <symbol id="svg-palette" viewBox="0 0 24 24"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></symbol>
+    <symbol id="svg-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="svg-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="svg-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="svg-layers" viewBox="0 0 24 24"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+    <symbol id="svg-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="svg-scan" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="m16 16-1.9-1.9"/></symbol>
+    <symbol id="svg-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  </svg>
   <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
   <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-label" id="cursorLabel"></span></div>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -87,16 +101,82 @@
     </section>
   </main>
 
+    <!-- Detailed Multi-Column Footer -->
   <footer class="footer">
-    <div class="container footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
-      <p class="copyright">&copy; <span id="year"></span> Notation Bytes. All rights reserved.</p>
-      <ul class="footer-legal">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="case-studies.html">Case Studies</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="process.html">Process</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand-col">
+          <a href="index.html" class="logo">
+            <img src="assets/logo-icon.png" alt="Notation Bytes brand emblem logo" class="logo-img" width="38" height="38" loading="lazy" decoding="async" />
+            <span class="logo-text">Notation Bytes</span>
+          </a>
+          <p class="footer-tag">
+            <strong>Notation in. Bytes out.</strong> Web development, technical SEO, graphic design, malware removal, and dedicated remote developers for businesses worldwide.
+          </p>
+          <div class="footer-socials">
+            <a href="contact.html" aria-label="LinkedIn">LinkedIn</a>
+            <a href="contact.html" aria-label="Upwork">Upwork</a>
+            <a href="contact.html" aria-label="Fiverr">Fiverr</a>
+            <a href="contact.html" aria-label="GitHub">GitHub</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Macro Services</h4>
+          <ul>
+            <li><a href="wordpress-development.html">WordPress &amp; WooCommerce</a></li>
+            <li><a href="shopify-development.html">Shopify Store Development</a></li>
+            <li><a href="seo-services.html">Full-Funnel SEO Growth</a></li>
+            <li><a href="services.html">Brand &amp; Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Micro &amp; Dedicated</h4>
+          <ul>
+            <li><a href="seo-services.html">Speed &amp; Core Web Vitals</a></li>
+            <li><a href="malware-removal.html">Malware Cleanup &amp; Security</a></li>
+            <li><a href="seo-services.html">Technical SEO &amp; Schema Audit</a></li>
+            <li><a href="staff-augmentation.html">Dedicated Developers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hire &amp; Company</h4>
+          <ul>
+            <li><a href="services.html">All Services</a></li>
+            <li><a href="staff-augmentation.html">Hire Dedicated Devs</a></li>
+            <li><a href="case-studies.html">Case Studies</a></li>
+            <li><a href="process.html">Our Process</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="admin.html">Admin Panel</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact-col">
+          <h4>Get in Touch</h4>
+          <ul class="footer-contact-list">
+            <li><a href="https://wa.me/923000000000?text=Hi%20Notation%20Bytes%2C%20I%20would%20like%20a%20free%20website%20audit." target="_blank" rel="noopener">WhatsApp: +92 300 0000000</a></li>
+            <li><a href="tel:+923000000000">Call: +92 300 0000000</a></li>
+            <li><button type="button" class="link-btn" data-copy-wechat>WeChat: notationbytes (copy)</button></li>
+            <li><a href="mailto:hello@notationbytes.com">hello@notationbytes.com</a></li>
+            <li>Lahore, Punjab, Pakistan</li>
+            <li>Worldwide Remote Support</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary btn-sm magnetic" data-cursor="AUDIT">Get Free Audit &rarr;</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; <span id="year"></span> Notation Bytes. All rights reserved.</p>
+        <ul class="footer-legal">
+          <li><a href="faq.html">Privacy Policy</a></li>
+          <li><a href="faq.html">Terms of Service</a></li>
+          <li><a href="#hero">Back to top &uarr;</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 
