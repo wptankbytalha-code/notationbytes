@@ -1421,7 +1421,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   transition: max-height 0.3s ease;
 }
 
-.faq-item.open .faq-answer { max-height: 220px; }
+.faq-item.open .faq-answer { max-height: 360px; }
 .faq-answer p { padding: 0 22px 18px; color: var(--text-muted); font-size: 0.92rem; }
 
 /* Contact Box */

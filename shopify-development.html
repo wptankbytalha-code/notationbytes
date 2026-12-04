@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopify Store Development &amp; Liquid Experts | Notation Bytes</title>
+  <meta name="description" content="Turn store visitors into repeat buyers. Notation Bytes builds custom Shopify themes, Liquid sections, WooCommerce-to-Shopify migrations, and conversion-focused product UX." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#272a2c" />
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/logo-icon.png" />
+  <link rel="canonical" href="https://notationbytes.com/shopify-development.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shopify Store Development &amp; Liquid Experts | Notation Bytes" />
+  <meta property="og:description" content="Custom Shopify themes, bespoke Liquid sections, migrations, and mobile checkout optimization." />
+  <meta property="og:image" content="https://notationbytes.com/assets/logo-icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Shopify Store Development & Custom Liquid Engineering",
+    "provider": { "@type": "Organization", "name": "Notation Bytes", "url": "https://notationbytes.com/" },
+    "areaServed": "Worldwide",
+    "serviceType": "Shopify Development, Custom Liquid, Store Migration, Conversion Optimization"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-label" id="cursorLabel"></span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Notation Bytes home">
+        <img src="assets/logo-icon.png" alt="Notation Bytes brand emblem logo" class="logo-img" width="38" height="38" decoding="async" />
+        <span class="logo-text">Notation Bytes</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="wordpress-development.html">WordPress</a>
+        <a href="shopify-development.html">Shopify</a>
+        <a href="seo-services.html">SEO</a>
+        <a href="malware-removal.html">Security</a>
+        <a href="staff-augmentation.html">Hire Talent</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm magnetic" data-cursor="AUDIT">Get Free Audit</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="kick gs-hero"><span class="kick-line"></span>Shopify &middot; Custom Liquid &middot; Migrations &middot; CRO</div>
+          <h1 class="hero-title gs-hero">Shopify stores <span class="accent-highlight">built to sell.</span></h1>
+          <p class="hero-subtitle gs-hero">Traffic is expensive. Stop leaking sales to generic templates and clunky mobile product pages. We craft custom Shopify themes and Liquid sections engineered for higher conversion rates.</p>
+          <div class="hero-cta gs-hero">
+            <a href="#contact" class="btn btn-primary magnetic" data-cursor="START">Launch or Upgrade Your Store &rarr;</a>
+            <a href="index.html#work" class="btn btn-outline magnetic" data-cursor="WORK">See Store Case Studies</a>
+          </div>
+          <ul class="hero-ticks gs-hero">
+            <li><span class="tick-icon">✓</span> Custom Shopify Liquid</li>
+            <li><span class="tick-icon">✓</span> Zero-Data-Loss Migrations</li>
+            <li><span class="tick-icon">✓</span> Speed-First App Setup</li>
+          </ul>
+        </div>
+        <aside class="audit-card tilt-3d gs-hero-card" data-cursor="3D">
+          <div class="audit-head"><span class="audit-pill">Free Store Audit</span><span class="audit-shield">CRO &amp; Speed</span></div>
+          <form id="auditForm" class="audit-form" novalidate>
+            <h3>Get a free Shopify store audit</h3>
+            <p>We review product page UX, Liquid bloat, app scripts, and checkout friction.</p>
+            <div class="form-group"><label for="auditUrl">Your Shopify store URL</label><input type="text" id="auditUrl" name="website" placeholder="yourstore.com" /></div>
+            <div class="form-group"><label for="auditEmail">Your email</label><input type="email" id="auditEmail" name="email" required placeholder="you@brand.com" /></div>
+            <button type="submit" class="btn btn-primary full-width magnetic" data-cursor="SEND">Get My Free Audit &rarr;</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt perspective-section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-tag">Shopify Solutions</span>
+          <h2>Everything your e-commerce brand needs to grow</h2>
+        </div>
+        <div class="services-grid">
+          <article class="service-card spotlight-card tilt-3d gs-sec-services" data-cursor="SOLVE">
+            <div class="service-icon"><img src="https://cdn.simpleicons.org/shopify/f5f3ef" alt="Custom Shopify theme setup" class="official-ico" width="24" height="24" /></div>
+            <h3>Custom Theme &amp; Liquid</h3>
+            <p>Bespoke Shopify OS 2.0 sections, upsell drawers, bundle builders, and interactive product galleries written cleanly in Liquid.</p>
+          </article>
+          <article class="service-card spotlight-card tilt-3d gs-sec-services" data-cursor="SOLVE">
+            <div class="service-icon"><img src="https://cdn.simpleicons.org/stripe/f5f3ef" alt="Shopify checkout and payments" class="official-ico" width="24" height="24" /></div>
+            <h3>Conversion Rate Optimization</h3>
+            <p>Trust badges, sticky add-to-cart, clear shipping/return hooks, and mobile-first layouts that turn ad clicks into orders.</p>
+          </article>
+          <article class="service-card spotlight-card tilt-3d gs-sec-services" data-cursor="SOLVE">
+            <div class="service-icon"><img src="https://cdn.simpleicons.org/woocommerce/f5f3ef" alt="WooCommerce to Shopify migration" class="official-ico" width="24" height="24" /></div>
+            <h3>Store Migrations</h3>
+            <p>Seamless migration from WooCommerce, Magento, or Wix to Shopify—preserving products, customer data, and SEO redirects.</p>
+          </article>
+          <article class="service-card spotlight-card tilt-3d gs-sec-services" data-cursor="SOLVE">
+            <div class="service-icon"><img src="https://cdn.simpleicons.org/lighthouse/f5f3ef" alt="Shopify speed optimization" class="official-ico" width="24" height="24" /></div>
+            <h3>App Cleanup &amp; Speed</h3>
+            <p>Remove leftover app scripts slowing down your storefront and replace heavy apps with lightweight native Liquid code.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section perspective-section" id="contact">
+      <div class="container">
+        <div class="contact-box gs-sec-contact">
+          <div class="contact-info">
+            <span class="section-tag">Scale Your Store</span>
+            <h2>Ready to launch or optimize your Shopify store?</h2>
+            <p class="muted-light">Share your store URL or product vision and we will prepare a custom scope.</p>
+          </div>
+          <form id="leadForm" class="lead-form" novalidate>
+            <input type="hidden" name="service" value="Shopify store development (Macro)" />
+            <div class="form-step">
+              <div class="form-group"><label for="leadName">Your Name</label><input type="text" id="leadName" name="name" required placeholder="Jane Smith" /></div>
+              <div class="form-group"><label for="leadEmail">Email Address</label><input type="email" id="leadEmail" name="email" required placeholder="jane@brand.com" /></div>
+              <div class="form-group"><label for="leadWebsite">Store URL (optional)</label><input type="text" id="leadWebsite" name="website" placeholder="yourstore.com" /></div>
+              <div class="form-group"><label for="leadMsg">Store Goals</label><textarea id="leadMsg" name="message" rows="3" required placeholder="New store build, Liquid section, or migration..."></textarea></div>
+              <button type="submit" class="btn btn-primary full-width magnetic" data-cursor="SEND">Request Custom Scope &rarr;</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+      <p class="copyright">&copy; <span id="year"></span> Notation Bytes. All rights reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="wordpress-development.html">WordPress</a></li>
+        <li><a href="seo-services.html">SEO</a></li>
+        <li><a href="malware-removal.html">Security</a></li>
+        <li><a href="staff-augmentation.html">Hire Talent</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"><span class="toast-icon">✓</span><span id="toastMessage">Request received!</span></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
