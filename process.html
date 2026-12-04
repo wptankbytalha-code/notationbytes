@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Process — How Notation Bytes Delivers | Notation Bytes</title>
+  <meta name="description" content="See Notation Bytes' 4-phase engineering process in full detail: Discovery & Custom Scope, UX Design & Flow, Staging Build & QA, and Zero-Downtime Launch & Ongoing Care." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#272a2c" />
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/logo-icon.png" />
+  <link rel="canonical" href="https://notationbytes.com/process.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Our Process — How Notation Bytes Delivers | Notation Bytes" />
+  <meta property="og:description" content="A transparent, milestone-driven workflow from brief and prototype to QA testing, launch, and ongoing care." />
+  <meta property="og:image" content="https://notationbytes.com/assets/logo-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-label" id="cursorLabel"></span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Notation Bytes home">
+        <img src="assets/logo-icon.png" alt="Notation Bytes brand emblem logo" class="logo-img" width="38" height="38" decoding="async" />
+        <span class="logo-text">Notation Bytes</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="services.html">Services</a>
+        <a href="malware-removal.html">Security</a>
+        <a href="staff-augmentation.html">Hire Talent</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="process.html">Process</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm magnetic" data-cursor="AUDIT">Start Project</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="hero-content" style="max-width:780px;">
+          <div class="kick gs-hero"><span class="kick-line"></span>Our Workflow &middot; Zero Guesswork</div>
+          <h1 class="hero-title gs-hero">Notation in. <span class="accent-highlight">Predictable bytes out.</span></h1>
+          <p class="hero-subtitle gs-hero">Every project—whether a targeted Micro sprint or a full Macro build—follows a structured four-phase engineering workflow so you always know what is being built, why it matters, and what comes next.</p>
+          <div class="hero-cta gs-hero">
+            <a href="contact.html" class="btn btn-primary magnetic" data-cursor="START">Start Phase 01: Free Audit &rarr;</a>
+            <a href="case-studies.html" class="btn btn-outline magnetic" data-cursor="WORK">See Finished Results</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Detailed 4-Phase Process -->
+    <section class="section section-alt perspective-section">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <span class="section-tag">Full Process Breakdown</span>
+          <h2>Four phases from initial brief to live growth</h2>
+          <p>Clear checkpoints, private staging previews, and full ownership at every milestone.</p>
+        </div>
+
+        <div class="services-grid" style="grid-template-columns: repeat(2, 1fr);">
+          <article class="service-card spotlight-card tilt-3d gs-sec-process" data-cursor="PHASE 1">
+            <div class="card-top"><span class="scope-badge macro">Phase 01</span><span class="scope-tag">Discovery &amp; Audit</span></div>
+            <h3>Brief, Technical Audit &amp; Custom Scope</h3>
+            <p>We diagnose what is holding your current site back—slow assets, weak conversion flow, crawl blockers, or security vulnerabilities—and map a clear plan.</p>
+            <ul class="service-features">
+              <li>Business goals, audience &amp; competitor review</li>
+              <li>Speed, SEO &amp; security baseline check</li>
+              <li>Clear deliverable list &amp; custom-scoped proposal</li>
+              <li>Direct communication channel setup (WhatsApp / Slack / Email)</li>
+            </ul>
+          </article>
+
+          <article class="service-card spotlight-card tilt-3d gs-sec-process" data-cursor="PHASE 2">
+            <div class="card-top"><span class="scope-badge macro">Phase 02</span><span class="scope-tag">UX &amp; Architecture</span></div>
+            <h3>Wireframes, UI Design &amp; Conversion Copy</h3>
+            <p>Before writing production theme code, we structure the page hierarchy, visual system, and marketing hooks so every section guides visitors to act.</p>
+            <ul class="service-features">
+              <li>Conversion-first section flow &amp; CTA placement</li>
+              <li>Responsive desktop &amp; mobile layout review</li>
+              <li>Brand typography, icon &amp; color alignment</li>
+              <li>Client sign-off checkpoint before development</li>
+            </ul>
+          </article>
+
+          <article class="service-card spotlight-card tilt-3d gs-sec-process" data-cursor="PHASE 3">
+            <div class="card-top"><span class="scope-badge macro">Phase 03</span><span class="scope-tag">Engineering &amp; QA</span></div>
+            <h3>Staging Build, Animations &amp; Rigorous Testing</h3>
+            <p>We build on a private staging environment—clean WordPress/ACF/JetEngine, Shopify Liquid, or custom code—and test every interaction across devices.</p>
+            <ul class="service-features">
+              <li>Clean, modular PHP, Liquid, JS &amp; CSS</li>
+              <li>Core Web Vitals &amp; image optimization</li>
+              <li>Technical SEO, meta tags &amp; JSON-LD schema</li>
+              <li>Cross-browser, mobile &amp; security hardening checks</li>
+            </ul>
+          </article>
+
+          <article class="service-card spotlight-card tilt-3d gs-sec-process" data-cursor="PHASE 4">
+            <div class="card-top"><span class="scope-badge macro">Phase 04</span><span class="scope-tag">Launch &amp; Scale</span></div>
+            <h3>Zero-Downtime Launch, Handover &amp; Care</h3>
+            <p>We deploy cleanly to your live hosting or Shopify store, verify Search Console &amp; analytics, and hand over 100% ownership of your code and accounts.</p>
+            <ul class="service-features">
+              <li>DNS, SSL &amp; redirect verification at go-live</li>
+              <li>Full admin credentials &amp; source code handover</li>
+              <li>Team walkthrough for effortless content edits</li>
+              <li>Optional ongoing maintenance, SEO &amp; security care</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="cta-banner gs-reveal">
+          <div>
+            <strong>Ready to kick off Phase 01?</strong>
+            <span>Send your website URL or project brief for a complimentary audit and custom scope.</span>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="contact.html" class="btn btn-primary btn-sm magnetic" data-cursor="AUDIT">Start Your Project &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+      <p class="copyright">&copy; <span id="year"></span> Notation Bytes. All rights reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="case-studies.html">Case Studies</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status"><span class="toast-icon">✓</span><span id="toastMessage">Request received!</span></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

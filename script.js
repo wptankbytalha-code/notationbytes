@@ -749,23 +749,9 @@ document.addEventListener('DOMContentLoaded', () => {
       desc.textContent = p.description;
 
       const cta = document.createElement('a');
-      cta.href = p.url || '#contact';
-      if (p.url) {
-        cta.target = '_blank';
-        cta.rel = 'noopener';
-        cta.textContent = 'View live project →';
-      } else {
-        cta.className = 'card-cta';
-        cta.dataset.topic = p.service || 'WordPress development (Macro)';
-        cta.innerHTML = 'Request similar build &rarr;';
-        cta.addEventListener('click', () => {
-          if (serviceSelect && cta.dataset.topic) {
-            const opt = Array.from(serviceSelect.options).find((o) => o.value === cta.dataset.topic);
-            if (opt) serviceSelect.value = cta.dataset.topic;
-          }
-        });
-      }
-      if (!cta.className) cta.className = 'card-cta';
+      cta.className = 'card-cta';
+      cta.href = p.detailUrl || `case-study.html?id=${encodeURIComponent(p.id)}`;
+      cta.innerHTML = 'Read case study &rarr;';
 
       body.append(h3, desc, cta);
       article.append(imgWrap, body);
