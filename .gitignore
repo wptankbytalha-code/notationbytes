@@ -1,0 +1,7 @@
+# Keep local Windows dev server out of Hostinger production
+server.ps1
+
+# Preserve live leads & uploaded images on Hostinger
+data/leads.json
+uploads/*
+!uploads/.gitkeep

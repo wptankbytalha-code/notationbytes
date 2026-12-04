@@ -1,0 +1,13 @@
+DirectoryIndex index.html
+
+RewriteEngine On
+
+# Route /api/* requests to api.php on Hostinger Apache
+RewriteRule ^api/auth$ api.php?route=auth [QSA,L]
+RewriteRule ^api/projects$ api.php?route=projects [QSA,L]
+RewriteRule ^api/leads$ api.php?route=leads [QSA,L]
+
+# Prevent direct browsing of data JSON files if desired (optional: comment out if using static fallback)
+<Files "leads.json">
+  Require all denied
+</Files>

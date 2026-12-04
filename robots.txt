@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://notationbytes.com/sitemap.xml
