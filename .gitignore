@@ -5,3 +5,5 @@ server.ps1
 data/leads.json
 uploads/*
 !uploads/.gitkeep
+
+notationbytes/
