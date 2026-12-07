@@ -2,19 +2,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const isFinePointer = window.matchMedia('(pointer: fine)').matches;
 
-  // Site Preloader dismissal
+  // Site Preloader dismissal (fast, non-blocking for Speed Index)
   const siteLoader = document.getElementById('siteLoader');
   const hideLoader = () => {
     if (!siteLoader) return;
     siteLoader.classList.add('is-done');
-    setTimeout(() => siteLoader.remove(), 500);
+    setTimeout(() => siteLoader.remove(), 350);
   };
-  if (document.readyState === 'complete') {
-    setTimeout(hideLoader, 380);
-  } else {
-    window.addEventListener('load', () => setTimeout(hideLoader, 380));
-    setTimeout(hideLoader, 1600);
-  }
+  requestAnimationFrame(() => setTimeout(hideLoader, 80));
 
   // Footer year
   const yearEl = document.getElementById('year');
@@ -210,12 +205,12 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // ===========================
-  // Three.js 3D Hero Scene
+  // Three.js 3D Hero Scene (Desktop + Idle-Deferred + Viewport-Paused for 0ms Mobile TBT)
   // ===========================
   const initThreeHero = () => {
     const canvas = document.getElementById('hero-canvas');
     const heroSection = document.getElementById('hero');
-    if (!canvas || !heroSection || !window.THREE || prefersReducedMotion) return;
+    if (!canvas || !heroSection || !window.THREE || prefersReducedMotion || window.innerWidth < 768) return;
 
     try {
       const scene = new THREE.Scene();
@@ -224,9 +219,9 @@ document.addEventListener('DOMContentLoaded', () => {
       const camera = new THREE.PerspectiveCamera(55, width / height, 0.1, 100);
       camera.position.z = 7.8;
 
-      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, powerPreference: 'low-power' });
       renderer.setSize(width, height);
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
 
       // 3D Outer Wireframe Polyhedron (Favicon Charcoal & Platinum)
       const outerGeo = new THREE.IcosahedronGeometry(2.6, 1);
@@ -240,8 +235,8 @@ document.addEventListener('DOMContentLoaded', () => {
       outerMesh.position.set(1.7, 0.1, -1.4);
       scene.add(outerMesh);
 
-      // 3D Inner TorusKnot ("Bytes" Core)
-      const knotGeo = new THREE.TorusKnotGeometry(1.05, 0.28, 96, 16);
+      // 3D Inner TorusKnot ("Bytes" Core — lightweight segments)
+      const knotGeo = new THREE.TorusKnotGeometry(1.05, 0.28, 48, 10);
       const knotMat = new THREE.MeshBasicMaterial({
         color: 0xe5e7eb,
         wireframe: true,
@@ -253,7 +248,7 @@ document.addEventListener('DOMContentLoaded', () => {
       scene.add(knotMesh);
 
       // Floating "Bytes" Particle Field
-      const count = 300;
+      const count = 160;
       const positions = new Float32Array(count * 3);
       for (let i = 0; i < count; i++) {
         positions[i * 3] = (Math.random() - 0.5) * 18;
@@ -276,6 +271,8 @@ document.addEventListener('DOMContentLoaded', () => {
       let currentX = 0;
       let currentY = 0;
       let iconPulse = 0;
+      let heroVisible = true;
+      let rafId = null;
 
       window.__nbIconPulse = () => {
         iconPulse = 1;
@@ -285,11 +282,15 @@ document.addEventListener('DOMContentLoaded', () => {
         const rect = heroSection.getBoundingClientRect();
         targetX = ((e.clientX - rect.left) / rect.width - 0.5) * 0.9;
         targetY = ((e.clientY - rect.top) / rect.height - 0.5) * 0.7;
-      });
+      }, { passive: true });
 
       const clock = new THREE.Clock();
       const animate = () => {
-        requestAnimationFrame(animate);
+        if (!heroVisible || document.hidden) {
+          rafId = null;
+          return;
+        }
+        rafId = requestAnimationFrame(animate);
         const t = clock.getElapsedTime();
 
         currentX += (targetX - currentX) * 0.06;
@@ -313,6 +314,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
         renderer.render(scene, camera);
       };
+
+      const heroObserver = new IntersectionObserver((entries) => {
+        heroVisible = entries[0].isIntersecting;
+        if (heroVisible && !rafId) animate();
+      }, { threshold: 0.05 });
+      heroObserver.observe(heroSection);
+
       animate();
 
       window.addEventListener('resize', () => {
@@ -326,7 +334,12 @@ document.addEventListener('DOMContentLoaded', () => {
       // Fallback gracefully if WebGL is unavailable
     }
   };
-  initThreeHero();
+
+  if ('requestIdleCallback' in window) {
+    requestIdleCallback(initThreeHero, { timeout: 600 });
+  } else {
+    setTimeout(initThreeHero, 120);
+  }
 
   // ===========================
   // Distinct GSAP Animations Per Section

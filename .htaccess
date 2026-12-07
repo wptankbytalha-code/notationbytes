@@ -7,7 +7,24 @@ RewriteRule ^api/auth$ api.php?route=auth [QSA,L]
 RewriteRule ^api/projects$ api.php?route=projects [QSA,L]
 RewriteRule ^api/leads$ api.php?route=leads [QSA,L]
 
-# Prevent direct browsing of data JSON files if desired (optional: comment out if using static fallback)
+# Prevent direct browsing of leads JSON
 <Files "leads.json">
   Require all denied
 </Files>
+
+# Gzip Compression for faster Core Web Vitals
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+# Browser Caching for Static Assets
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType image/x-icon "access plus 1 year"
+</IfModule>
