@@ -49,23 +49,72 @@
   <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-label" id="cursorLabel"></span></div>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
+  <div class="sos-bar">
+    <div class="container sos-inner">
+      <span>Hacked, slow or broken site? Urgent work is available on request.</span>
+      <a href="malware-removal.html">Get emergency cleanup &rarr;</a>
+    </div>
+  </div>
+
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="logo" aria-label="Notation Bytes home">
         <img src="assets/logo-icon.png" alt="Notation Bytes brand emblem logo" class="logo-img" width="38" height="38" decoding="async" />
         <span class="logo-text">Notation Bytes</span>
       </a>
+
       <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
-        <a href="services.html">Services</a>
+        <div class="nav-item has-mega">
+          <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="megaServices">
+            Services
+            <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="mega-menu" id="megaServices" role="region" aria-label="Services Menu">
+            <div class="container mega-grid">
+              <div class="mega-col">
+                <h4>WordPress &amp; Shopify</h4>
+                <a class="mega-link" href="wordpress-development.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-code"/></svg></span><div><strong>WordPress Development</strong><span>Custom themes, WooCommerce, ACF &amp; JetEngine</span></div></a>
+                <a class="mega-link" href="woocommerce-development.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-bag"/></svg></span><div><strong>WooCommerce Development</strong><span>Custom product templates &amp; checkout</span></div></a>
+                <a class="mega-link" href="shopify-development.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-bag"/></svg></span><div><strong>Shopify Development</strong><span>Custom themes, Liquid sections &amp; migrations</span></div></a>
+                <a class="mega-link" href="shopify-liquid-development.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-layers"/></svg></span><div><strong>Custom Liquid Sections</strong><span>OS 2.0 sections, upsell drawers &amp; bundles</span></div></a>
+              </div>
+
+              <div class="mega-col">
+                <h4>SEO &amp; Speed</h4>
+                <a class="mega-link" href="seo-services.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-trend"/></svg></span><div><strong>Technical SEO Services</strong><span>Indexing, schema, Core Web Vitals &amp; keywords</span></div></a>
+                <a class="mega-link" href="technical-seo-audit.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-search"/></svg></span><div><strong>Technical SEO Audit</strong><span>Crawl errors, 404s, canonicals &amp; fix list</span></div></a>
+                <a class="mega-link" href="speed-optimization.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-zap"/></svg></span><div><strong>Speed Optimization</strong><span>Core Web Vitals fixes for WordPress &amp; Shopify</span></div></a>
+                <a class="mega-link" href="schema-markup-service.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-code"/></svg></span><div><strong>Schema Markup (JSON-LD)</strong><span>Valid Organization, Service &amp; Product data</span></div></a>
+              </div>
+
+              <div class="mega-col">
+                <h4>Security, White Label &amp; Design</h4>
+                <a class="mega-link" href="malware-removal.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-shield"/></svg></span><div><strong>Malware Removal</strong><span>Cleanup, backdoors, Google warning &amp; hardening</span></div></a>
+                <a class="mega-link" href="staff-augmentation.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-users"/></svg></span><div><strong>White Label Developers</strong><span>Dedicated WordPress, Shopify &amp; SEO specialists</span></div></a>
+                <a class="mega-link" href="brand-design.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-palette"/></svg></span><div><strong>Brand &amp; UI Design</strong><span>Brand visuals, Figma UI &amp; ad creatives</span></div></a>
+                <a class="mega-link" href="landing-page-development.html"><span class="mega-ico"><svg class="svg-ico"><use href="#svg-layers"/></svg></span><div><strong>Landing Page Development</strong><span>Focused conversion pages on WordPress or Shopify</span></div></a>
+              </div>
+
+              <div class="mega-promo">
+                <span class="promo-tag">All Services</span>
+                <h3>See the full Notation Bytes service catalog</h3>
+                <p>Explore all main services, sub-services, industry builds, and remote regions.</p>
+                <a href="services.html" class="btn btn-light btn-sm full-width">Browse All Services &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <a href="malware-removal.html">Security</a>
-        <a href="staff-augmentation.html">Hire Talent</a>
+        <a href="staff-augmentation.html">White Label</a>
         <a href="case-studies.html">Case Studies</a>
         <a href="process.html">Process</a>
         <a href="about.html">About</a>
         <a href="faq.html">FAQ</a>
       </nav>
+
       <div class="nav-actions">
-        <a href="contact.html" class="btn btn-primary btn-sm magnetic" data-cursor="AUDIT">Get Free Audit</a>
+        <a href="contact.html" class="btn btn-primary btn-sm magnetic" data-cursor="AUDIT">Contact Us</a>
         <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -109,47 +158,43 @@
             <span class="logo-text">Notation Bytes</span>
           </a>
           <p class="footer-tag">
-            <strong>Notation in. Bytes out.</strong> Web development, technical SEO, graphic design, malware removal, and dedicated remote developers for businesses worldwide.
+            <strong>Notation in. Bytes out.</strong> WordPress, Shopify, technical SEO, speed, malware cleanup, and white label developers from Lahore, Pakistan.
           </p>
-          <div class="footer-socials">
-            <a href="contact.html" aria-label="LinkedIn">LinkedIn</a>
-            <a href="contact.html" aria-label="Upwork">Upwork</a>
-            <a href="contact.html" aria-label="Fiverr">Fiverr</a>
-            <a href="contact.html" aria-label="GitHub">GitHub</a>
-          </div>
         </div>
 
         <div class="footer-col">
-          <h4>Macro Services</h4>
+          <h4>WordPress &amp; Shopify</h4>
           <ul>
-            <li><a href="wordpress-development.html">WordPress &amp; WooCommerce</a></li>
-            <li><a href="shopify-development.html">Shopify Store Development</a></li>
-            <li><a href="seo-services.html">Full-Funnel SEO Growth</a></li>
-            <li><a href="services.html">Brand &amp; Graphic Design</a></li>
+            <li><a href="wordpress-development.html">WordPress Development</a></li>
+            <li><a href="woocommerce-development.html">WooCommerce Stores</a></li>
+            <li><a href="acf-jetengine-development.html">ACF Pro &amp; JetEngine</a></li>
+            <li><a href="shopify-development.html">Shopify Development</a></li>
+            <li><a href="shopify-liquid-development.html">Custom Liquid Sections</a></li>
+            <li><a href="shopify-migration.html">Shopify Migration</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Micro &amp; Dedicated</h4>
+          <h4>SEO, Speed &amp; Security</h4>
           <ul>
-            <li><a href="seo-services.html">Speed &amp; Core Web Vitals</a></li>
-            <li><a href="malware-removal.html">Malware Cleanup &amp; Security</a></li>
-            <li><a href="seo-services.html">Technical SEO &amp; Schema Audit</a></li>
-            <li><a href="staff-augmentation.html">Dedicated Developers</a></li>
+            <li><a href="seo-services.html">Technical SEO Services</a></li>
+            <li><a href="technical-seo-audit.html">Technical SEO Audit</a></li>
+            <li><a href="speed-optimization.html">Speed Optimization</a></li>
+            <li><a href="malware-removal.html">Malware Removal</a></li>
+            <li><a href="wordpress-redirect-hack-fix.html">Spam Redirect Fix</a></li>
+            <li><a href="google-blacklist-removal.html">Google Warning Removal</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Hire &amp; Company</h4>
+          <h4>White Label, Design &amp; Areas</h4>
           <ul>
-            <li><a href="services.html">All Services</a></li>
-            <li><a href="staff-augmentation.html">Hire Dedicated Devs</a></li>
-            <li><a href="case-studies.html">Case Studies</a></li>
-            <li><a href="process.html">Our Process</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="faq.html">FAQ</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="admin.html">Admin Panel</a></li>
+            <li><a href="staff-augmentation.html">White Label Developers</a></li>
+            <li><a href="brand-design.html">Brand &amp; UI Design</a></li>
+            <li><a href="manufacturer-website-design.html">Manufacturer Websites</a></li>
+            <li><a href="web-development-lahore.html">Lahore</a> &middot; <a href="usa.html">USA</a> &middot; <a href="uk.html">UK</a></li>
+            <li><a href="uae.html">UAE</a> &middot; <a href="china-hong-kong.html">HK &amp; China</a></li>
+            <li><a href="case-studies.html">Case Studies</a> &middot; <a href="process.html">Process</a></li>
           </ul>
         </div>
 
@@ -161,17 +206,16 @@
             <li><button type="button" class="link-btn" data-copy-wechat>WeChat: notationbytes (copy)</button></li>
             <li><a href="mailto:info@notationbytes.com">info@notationbytes.com</a></li>
             <li>Lahore, Punjab, Pakistan</li>
-            <li>Worldwide Remote Support</li>
           </ul>
-          <a href="contact.html" class="btn btn-primary btn-sm magnetic" data-cursor="AUDIT">Get Free Audit &rarr;</a>
+          <a href="contact.html" class="btn btn-primary btn-sm magnetic" data-cursor="AUDIT">Contact Us &rarr;</a>
         </div>
       </div>
 
       <div class="footer-bottom">
         <p class="copyright">&copy; <span id="year"></span> Notation Bytes. All rights reserved.</p>
         <ul class="footer-legal">
-          <li><a href="faq.html">Privacy Policy</a></li>
-          <li><a href="faq.html">Terms of Service</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
           <li><a href="#hero">Back to top &uarr;</a></li>
         </ul>
       </div>
