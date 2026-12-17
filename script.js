@@ -646,9 +646,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const data = await res.json().catch(() => ({}));
         if (!res.ok || !data.ok) throw new Error(data.error || 'Request failed');
         auditForm.reset();
-        showToast('Audit request sent! We will be in touch with your review shortly.');
+        showToast('Thank you. We received your request and will reply soon.');
       } catch (_) {
-        showToast('Could not submit online. Please message WhatsApp +92 318 600 8773 or email info@notationbytes.com.', true);
+        showToast('Your message was not sent. Please try again or WhatsApp +92 318 600 8773.', true);
       }
     });
   }
@@ -707,9 +707,9 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!res.ok || !data.ok) throw new Error(data.error || 'Request failed');
         leadForm.reset();
         setStep(1);
-        showToast('Request received! Notation Bytes will reach out shortly.');
+        showToast('Thank you. We received your request and will reply soon.');
       } catch (_) {
-        showToast('Could not submit online. Please message WhatsApp +92 318 600 8773 or email info@notationbytes.com.', true);
+        showToast('Your message was not sent. Please try again or WhatsApp +92 318 600 8773.', true);
       }
     });
   }
