@@ -336,10 +336,25 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
+  const loadThreeHero = () => {
+    const canvas = document.getElementById('hero-canvas');
+    const heroSection = document.getElementById('hero');
+    if (!canvas || !heroSection || prefersReducedMotion || window.innerWidth < 768) return;
+    if (window.THREE) {
+      initThreeHero();
+      return;
+    }
+    const threeScript = document.createElement('script');
+    threeScript.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    threeScript.async = true;
+    threeScript.onload = initThreeHero;
+    document.head.appendChild(threeScript);
+  };
+
   if ('requestIdleCallback' in window) {
-    requestIdleCallback(initThreeHero, { timeout: 600 });
+    requestIdleCallback(loadThreeHero, { timeout: 600 });
   } else {
-    setTimeout(initThreeHero, 120);
+    setTimeout(loadThreeHero, 120);
   }
 
   // ===========================
