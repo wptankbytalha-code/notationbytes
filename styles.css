@@ -1671,3 +1671,69 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .hamburger { display: flex; }
   .services-grid, .process-grid, .contact-channels { grid-template-columns: 1fr; }
 }
+
+/* Breadcrumb, Direct Answer, Last Updated, Estimated Time & Related Pages */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.breadcrumb a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.direct-answer {
+  font-size: 1.05rem;
+  color: #e4e7eb;
+  max-width: 62ch;
+  margin-bottom: 24px;
+  line-height: 1.65;
+}
+
+.last-updated {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 14px;
+}
+
+.est-time-box {
+  padding: 20px 24px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  margin-top: 24px;
+}
+
+.est-time-box h3 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.est-time-box p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+@media (max-width: 820px) {
+  .related-grid { grid-template-columns: 1fr; }
+}
+
+.toast.is-error {
+  border-color: #ef4444;
+}
+
+.toast.is-error .toast-icon {
+  color: #ef4444;
+}

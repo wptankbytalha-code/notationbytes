@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found (404) | Notation Bytes</title>
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#272a2c" />
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/logo-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" /></noscript>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span class="cursor-label" id="cursorLabel"></span></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Notation Bytes home">
+        <img src="assets/logo-icon.png" alt="Notation Bytes brand emblem logo" class="logo-img" width="38" height="38" decoding="async" />
+        <span class="logo-text">Notation Bytes</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="services.html">Services</a>
+        <a href="malware-removal.html">Security</a>
+        <a href="staff-augmentation.html">White Label</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="process.html">Process</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm magnetic" data-cursor="AUDIT">Contact Us</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container" style="text-align:center; padding: 60px 0;">
+        <div class="kick gs-hero" style="justify-content:center;"><span class="kick-line"></span>404 Error</div>
+        <h1 class="hero-title gs-hero">Page not found.</h1>
+        <p class="hero-subtitle gs-hero" style="margin-inline:auto;">The page you requested may have moved or does not exist. Explore our services below or message us directly.</p>
+        <div class="hero-cta gs-hero" style="justify-content:center;">
+          <a href="index.html" class="btn btn-primary magnetic" data-cursor="HOME">Back to Home &rarr;</a>
+          <a href="services.html" class="btn btn-outline magnetic" data-cursor="SERVICES">All Services</a>
+          <a href="contact.html" class="btn btn-outline magnetic" data-cursor="CONTACT">Contact Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="margin-top:0;border-top:0;padding-top:0;">
+      <p class="copyright">&copy; <span id="year"></span> Notation Bytes. All rights reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script defer src="script.js"></script>
+</body>
+</html>
